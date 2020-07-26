@@ -93,3 +93,8 @@
 - Disable VBScript / Windows Script Host
 	- https://success.trendmicro.com/solution/1099904
 	- https://technet.microsoft.com/en-us/library/ee198684.aspx
+
+- Windows Defender ASR rules
+	- https://docs.microsoft.com/en-us/windows/threat-protection/windows-defender-exploit-guard/attack-surface-reduction-exploit-guard
+	- https://docs.microsoft.com/en-us/windows/threat-protection/windows-defender-exploit-guard/enable-attack-surface-reduction
+	- https://docs.microsoft.com/en-us/windows/threat-protection/windows-defender-exploit-guard/evaluate-attack-surface-reduction
