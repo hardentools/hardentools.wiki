@@ -32,7 +32,6 @@
   - Block JavaScript or VBScript from launching downloaded executable content
   - Block execution of potentially obfuscated scripts
   - Block Win32 API calls from Office macros
-  - Block executable files from running unless they meet a prevalence, age, or trusted list criterion
   - Block untrusted and unsigned processes that run from USB
   - Use advanced protection against ransomware
   - Block process creations originating from PSExec and WMI commands
@@ -40,6 +39,9 @@
   - Block Adobe Reader from creating child processes
   - Block persistence through WMI event subscription
   - Block credential stealing from the Windows local security authority subsystem
+
+  The following ASR rules are *not* implemented right now:
+  - Block executable files from running unless they meet a prevalence, age, or trusted list criterion (due to too much impact, e.g. hardentools might get blocked)
 
 
 ### Microsoft Office
